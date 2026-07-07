@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveNow | Premium Car Rentals</title>
+    <meta
+      name="description"
+      content="Rent premium cars with a seamless booking experience."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen">
+      <div class="spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">DriveNow</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="pages/cars.html">Cars</a>
+          <a href="pages/offers.html">Offers</a>
+          <a href="pages/about.html">About</a>
+          <a href="pages/contact.html">Contact</a>
+          <a href="pages/faq.html">FAQ</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Luxury • Reliability • Flexibility</p>
+            <h1>Find your perfect ride for every journey.</h1>
+            <p>
+              Explore premium vehicles, flexible rentals, and amazing offers designed for modern travelers.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="pages/cars.html">Search Cars</a>
+              <a class="btn btn-secondary" href="pages/booking.html">Book Now</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>250+</strong>
+                <span>Cars Available</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>Customer Rating</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>Support</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card reveal">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="Luxury car" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Search & Filter</p>
+          <h2>Discover the right car in seconds</h2>
+        </div>
+        <div class="filter-card reveal">
+          <div class="filter-grid">
+            <input id="searchInput" type="text" placeholder="Search by brand or model" />
+            <select id="categoryFilter">
+              <option value="">All Categories</option>
+              <option value="SUV">SUV</option>
+              <option value="Sedan">Sedan</option>
+              <option value="Hatchback">Hatchback</option>
+              <option value="Luxury">Luxury</option>
+              <option value="Sports">Sports</option>
+              <option value="Electric">Electric</option>
+            </select>
+            <select id="fuelFilter">
+              <option value="">All Fuel Types</option>
+              <option value="Petrol">Petrol</option>
+              <option value="Diesel">Diesel</option>
+              <option value="Electric">Electric</option>
+            </select>
+            <select id="seatsFilter">
+              <option value="">Any Seats</option>
+              <option value="4">4 Seats</option>
+              <option value="5">5 Seats</option>
+              <option value="7">7 Seats</option>
+            </select>
+            <select id="ratingFilter">
+              <option value="">Any Rating</option>
+              <option value="4">4+ Stars</option>
+              <option value="4.5">4.5+ Stars</option>
+              <option value="5">5 Stars</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Fleet</p>
+          <h2>Popular cars for your next trip</h2>
+        </div>
+        <div id="carGrid" class="car-grid"></div>
+      </section>
+
+      <section class="section offers-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Special Offers</p>
+            <h2>Unlock big savings on every ride</h2>
+          </div>
+          <div class="offer-grid">
+            <article class="offer-card reveal">
+              <h3>Weekend Escape</h3>
+              <p>Enjoy 20% off on weekend bookings.</p>
+            </article>
+            <article class="offer-card reveal">
+              <h3>Student Discount</h3>
+              <p>Special reduced prices for students.</p>
+            </article>
+            <article class="offer-card reveal">
+              <h3>Corporate Rates</h3>
+              <p>Flexible monthly packages for teams.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by travelers worldwide</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <p>“The booking process was smooth and the car was spotless.”</p>
+            <div class="testimonial-author">
+              <strong>Maria P.</strong>
+              <span>⭐ 5.0</span>
+            </div>
+          </article>
+          <article class="testimonial-card reveal">
+            <p>“Excellent service, great prices, and amazing support.”</p>
+            <div class="testimonial-author">
+              <strong>Daniel R.</strong>
+              <span>⭐ 4.9</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>Everything you need for a stress-free rental</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">Affordable Prices</article>
+          <article class="feature-card reveal">24/7 Support</article>
+          <article class="feature-card reveal">Easy Booking</article>
+          <article class="feature-card reveal">Premium Cars</article>
+          <article class="feature-card reveal">GPS Enabled</article>
+          <article class="feature-card reveal">Fully Insured</article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Branch Locations</p>
+          <h2>Visit us at one of our premium hubs</h2>
+        </div>
+        <div class="location-grid">
+          <article class="location-card reveal">
+            <h3>Singapore</h3>
+            <p>88 Marina Bay Road</p>
+            <p>+65 8888 0000</p>
+          </article>
+          <article class="location-card reveal">
+            <h3>Dubai</h3>
+            <p>12 Sheikh Zayed Avenue</p>
+            <p>+971 50 000 0000</p>
+          </article>
+          <article class="location-card reveal">
+            <h3>London</h3>
+            <p>45 Queen Street</p>
+            <p>+44 20 0000 0000</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>How do I rent a car?</summary>
+            <p>Select a vehicle, choose dates, and complete the booking form.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What documents are required?</summary>
+            <p>A valid driving license and government-issued ID are required.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Can I cancel my booking?</summary>
+            <p>Yes, free cancellation is available up to 24 hours before pickup.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section container contact-section reveal">
+        <div class="contact-card">
+          <h2>Ready to hit the road?</h2>
+          <p>Contact our team for bespoke travel plans and premium vehicle support.</p>
+          <a class="btn btn-primary" href="pages/contact.html">Get in Touch</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>DriveNow</h3>
+          <p>Premium car rentals for business and leisure travel.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="pages/cars.html">Cars</a>
+          <a href="pages/offers.html">Offers</a>
+          <a href="pages/contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

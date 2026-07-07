@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking | DriveNow</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen">
+      <div class="spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="../index.html">DriveNow</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="cars.html">Cars</a>
+          <a href="offers.html">Offers</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">FAQ</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Secure Booking</p>
+        <h1>Reserve your premium car in minutes.</h1>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="booking-grid">
+        <div class="booking-card reveal">
+          <h2>Booking Details</h2>
+          <form id="bookingForm" class="booking-form">
+            <input name="name" placeholder="Customer Name" required />
+            <input name="email" type="email" placeholder="Email" required />
+            <input name="phone" placeholder="Phone Number" required />
+            <input name="pickupLocation" placeholder="Pickup Location" required />
+            <input id="pickupDate" name="pickupDate" type="date" required />
+            <input id="returnDate" name="returnDate" type="date" required />
+            <select id="carSelect" name="car">
+              <option value="">Select a car</option>
+            </select>
+            <textarea name="requests" placeholder="Additional Requests"></textarea>
+            <button class="btn btn-primary" type="submit">Confirm Booking</button>
+          </form>
+        </div>
+        <aside class="summary-card reveal">
+          <h3>Price Summary</h3>
+          <div class="summary-row"><span>Rental Days</span><strong id="rentalDays">0</strong></div>
+          <div class="summary-row"><span>Base Price</span><strong id="pricePerDay">$0</strong></div>
+          <div class="summary-row"><span>Insurance</span><strong id="insurance">$0</strong></div>
+          <div class="summary-row"><span>Taxes</span><strong id="tax">$0</strong></div>
+          <div class="summary-row"><span>Discount</span><strong id="discount">$0</strong></div>
+          <hr />
+          <div class="summary-row"><span>Total</span><strong id="total">$0</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>DriveNow</h3>
+          <p>Fast and secure rental bookings.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+    <script src="../script.js"></script>
+  </body>
+</html>

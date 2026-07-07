@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cars | DriveNow</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen">
+      <div class="spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="../index.html">DriveNow</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="cars.html" class="active">Cars</a>
+          <a href="offers.html">Offers</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">FAQ</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-hero" style="background-image: linear-gradient(120deg, rgba(0,0,0,0.45), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80'); background-size: cover;">
+      <div class="container">
+        <p class="eyebrow">Our Fleet</p>
+        <h1>Choose from premium cars for every trip.</h1>
+        <p>Filter by category, fuel type, seats, and rating to find the best match.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="filter-card reveal">
+        <div class="filter-grid">
+          <input id="searchInput" type="text" placeholder="Search by brand or model" />
+          <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="SUV">SUV</option>
+            <option value="Sedan">Sedan</option>
+            <option value="Hatchback">Hatchback</option>
+            <option value="Luxury">Luxury</option>
+            <option value="Sports">Sports</option>
+            <option value="Electric">Electric</option>
+          </select>
+          <select id="fuelFilter">
+            <option value="">All Fuel Types</option>
+            <option value="Petrol">Petrol</option>
+            <option value="Diesel">Diesel</option>
+            <option value="Electric">Electric</option>
+          </select>
+          <select id="seatsFilter">
+            <option value="">Any Seats</option>
+            <option value="4">4 Seats</option>
+            <option value="5">5 Seats</option>
+            <option value="7">7 Seats</option>
+          </select>
+          <select id="ratingFilter">
+            <option value="">Any Rating</option>
+            <option value="4">4+ Stars</option>
+            <option value="4.5">4.5+ Stars</option>
+            <option value="5">5 Stars</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div id="carGrid" class="car-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>DriveNow</h3>
+          <p>Premium car rentals for every road trip.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="cars.html">Cars</a>
+          <a href="offers.html">Offers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+    <script src="../script.js"></script>
+  </body>
+</html>
